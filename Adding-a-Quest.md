@@ -100,5 +100,7 @@ The parent of `quest_02.json` would be: "parent": ````"parent": "quest_giver:que
 
 <img width="500" height="280" alt="2026-05-14_12 45 07" src="https://github.com/user-attachments/assets/f4910dc9-eb34-43d0-bf3d-7c2eda02996b" />
 
+`"icon": "minecraft:iron_sword"` will display a iron sword.
+
 
 
