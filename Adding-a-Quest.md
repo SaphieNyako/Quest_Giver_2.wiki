@@ -73,6 +73,7 @@ These quest can have any name unlike the `root.json` file.
 [Quest Giver Setup Examples](https://github.com/SaphieNyako/Quest_Giver_2/tree/project/neoforge/1.21/src/main/resources/data/quest_giver/quest_lines/example_quest)
 
 ### Parent
+(Mandatory)
 
 `"parent"` is the link to the previous quest.
 
@@ -91,3 +92,13 @@ quest_lines
 The parent of `quest_01.json` would be: "parent": ````"parent": "quest_giver:root" ````
 
 The parent of `quest_02.json` would be: "parent": ````"parent": "quest_giver:quest_01" ````
+
+### Icon
+(Mandatory)
+
+`"icon"` is the item that should be displayed if there are multiple selectable quests.
+
+<img width="500" height="280" alt="2026-05-14_12 45 07" src="https://github.com/user-attachments/assets/f4910dc9-eb34-43d0-bf3d-7c2eda02996b" />
+
+
+
