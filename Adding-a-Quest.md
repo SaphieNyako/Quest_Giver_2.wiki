@@ -132,7 +132,7 @@ A quest has a "start" and a "complete" section.
 
 `"translate"` is a String. It can also have a link to a lang file. This can also be formatted(link).
 
-##Complete
+## Complete
 (Mandatory)
 ````
 "complete": {
