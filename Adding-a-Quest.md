@@ -106,6 +106,7 @@ The parent of `quest_02.json` would be: "parent": ````"parent": "quest_giver:que
 `"icon": "minecraft:iron_sword"` will display a iron sword.
 
 ## Start
+(Mandatory)
 
 A quest has a "start" and a "complete" section.
 
@@ -130,3 +131,39 @@ A quest has a "start" and a "complete" section.
 `"title"` the title will be shown above the quest window. This also has `"translate"` to show the text.
 
 `"translate"` is a String. It can also have a link to a lang file. This can also be formatted(link).
+
+##Complete
+(Mandatory)
+````
+"complete": {
+    "description": {
+      "translate": "Thank you for giving the sword!"
+    },
+    "title": {
+      "translate": "Gift Example"
+    }
+  }
+````
+`"complete"` also has a "descirption" and a "title".
+
+<img width="500" height="480" alt="2026-05-14_17 52 14" src="https://github.com/user-attachments/assets/eaa69d61-5de1-4391-b0b2-06e34b6abdae" />
+
+`"descirption"` shows the quest text with `"translate"`. This could describe what happens after the player completed their task.
+
+`"title"` the title will be shown above the quest window. This also has `"translate"` to show the text.
+
+`"translate"` is a String. It can also have a link to a lang file. This can also be formatted(link).
+
+## Task
+(Mandatory)
+
+````
+"tasks": [
+    {
+      "id": "quest_giver:gift",
+      "item": {
+        "item": "minecraft:iron_sword"
+      }
+    }
+  ]
+````
