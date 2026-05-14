@@ -74,7 +74,7 @@ These quest can have any name unlike the `root.json` file.
 
 ### Parent
 
-"parent" is the link to the previous quest. 
+`"parent"` is the link to the previous quest.
 
 If the parent quest is done this quest will be it's follow up.
 
