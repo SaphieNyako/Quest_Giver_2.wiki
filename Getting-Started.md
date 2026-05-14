@@ -18,7 +18,7 @@ Either by using Maven or droping the mod in the workspace folder.
 │               ├── your_background_name_background_03.png
 │               ├── your_background_name_button.png
 │               └── your_background_name_button_small.png
-│                   └── entries
+│                   
 └── data
     └── quest_giver
         ├── quest_lines
@@ -26,7 +26,7 @@ Either by using Maven or droping the mod in the workspace folder.
         │        ├── root.json
         │        ├── quest_01.json
         │        ├── quest_02.json
-        │        ├── quest_03.json
+        │        └── quest_03.json
         │
         ├── quest_line_links.json
         ├── quest_line_names.json
