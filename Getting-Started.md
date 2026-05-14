@@ -32,19 +32,45 @@ Either by using Maven or droping the mod in the workspace folder.
 ````
 ### Quest Line Name
 
+**Note:** A quest line holds multiple quests. 
+So you can have multiple quest lines with multiple quests. 
+But the quests in a quest line follow each other up.
+
 Decide on a name for your questline and add it to the `quest_line_links.json` file.
+In this example we use `example_quest_line` but it can be what ever you want.
+
 ````
 {
   "names": [
-    "example_quest"
+    "example_quest_line"
   ]
 }
 ````
-And a map named simular to the `quest_lines` folder
+And add a map named simular to the `quest_lines` folder
+
 ````
 └── data
     └── quest_giver
-        ├── quest_lines
-        │    └── example_quest
+        └── quest_lines
+             └── example_quest_line
+
+````
+
+You can add additional quest lines.
+
+````
+{
+  "names": [
+    "example_quest_line",
+    "addition_quest_line"
+  ]
+}
+````
+````
+└── data
+    └── quest_giver
+        └── quest_lines
+             ├── example_quest_line
+             └── additional_quest_line
 
 ````
