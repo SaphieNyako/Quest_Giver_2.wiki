@@ -202,7 +202,47 @@ If the player right clicks the NPC with the requested item the quest will be com
     }
   ]
 ````
+### Item Stack
 
+If the player has the required amount of items in their inventory the quest will be completed. 
+
+````
+"tasks": [
+    {
+      "amount": 2,
+      "id": "quest_giver:item_stack",
+      "item": {
+        "item": "minecraft:cooked_beef"
+      }
+    }
+  ]
+````
+
+### Kill
+
+If the player killed the `"entity"` that is referrenced a certain amount of `"times"` the quest will be completed. 
+
+````
+"tasks": [
+    {
+      "entity": "minecraft:sheep",
+      "id": "quest_giver:kill",
+      "times": 3
+    }
+  ]
+````
+### Pet
+
+If the player right clicks the entity referrenced at `"type"` without holding an item the quest will be completed.
+
+````
+"tasks": [
+    {
+      "id": "quest_giver:pet",
+      "type": "minecraft:wolf"
+    }
+  ]
+````
 ### Tame
 
 This task will be completed if the entity referrenced at `"type"` is tamed.
@@ -215,3 +255,35 @@ This task will be completed if the entity referrenced at `"type"` is tamed.
     }
   ]
 ````
+
+### Biome
+
+If the player moves into the `"biome"` the quest will be completed.
+
+````
+"tasks": [
+    {
+      "biome": "minecraft:meadow",
+      "id": "quest_giver:biome"
+    }
+  ]
+````
+### Structure
+
+If the player moves into the space of the `"structure"` the quest will be completed.
+
+````
+"tasks": [
+    {
+      "structure": "minecraft:shipwreck",
+      "id": "quest_giver:structure"
+    }
+  ]
+````
+
+### Special Task
+
+Modders can add special Tasks. 
+(link)
+
+## Reward
