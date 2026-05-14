@@ -2,7 +2,7 @@
 
 ### Install Quest Giver
 
-Modders will have to make a load option in their project, mod pack makers can ignore this part.
+Modders will have to make a load option in their project(mod pack makers can ignore this part).
 Either by using Maven or droping the mod in the workspace folder. 
 
 [Maven](https://www.cursemaven.com)
