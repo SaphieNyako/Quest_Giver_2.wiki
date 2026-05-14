@@ -287,7 +287,7 @@ Modders can add special Tasks.
 (link)
 
 ## Reward
-
+(Optional)
 There are two reward options already added by the Quest Giver Mod:
 * `"item"`
 * `"command"`
