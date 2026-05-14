@@ -1,3 +1,5 @@
+[Previous: Prerequisites](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Prerequisites)
+
 ### Install Quest Giver
 
 Modders will have to make a load option in their project, mod pack makers can ignore this part.
