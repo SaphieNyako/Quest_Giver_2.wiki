@@ -321,14 +321,14 @@ When the quest is done a command will run.
 
 **Note:** The command will run from the player. 
 Find the player that completed the quest with @s
-
+````
 "rewards": [
     {
       "id": "quest_giver:command",
       "command": "Insert Command String"
     }
   ]
-
+````
 ### Custom Rewards
 
 Modders can make Custom Reward Options
