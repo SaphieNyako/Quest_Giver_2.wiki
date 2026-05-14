@@ -70,5 +70,15 @@ These quest can have any name unlike the `root.json` file.
 }
 ````
 
+[Quest Giver Setup Examples](https://github.com/SaphieNyako/Quest_Giver_2/tree/project/neoforge/1.21/src/main/resources/data/quest_giver/quest_lines/example_quest)
+
+### Parent
+
+"parent" is the link to the previous quest. 
+
+If the parent quest is done this quest will be it's follow up.
+
+**Note:** There can be multiple quests with the same parent. 
+
 
 
