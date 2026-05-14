@@ -8,6 +8,7 @@ Either by using Maven or droping the mod in the workspace folder.
 ### Example Structure
 
 ├── assets
+
 │   └── quest_giver
 │       └── textures
 │           └── gui
