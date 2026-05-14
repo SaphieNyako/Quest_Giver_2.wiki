@@ -80,3 +80,6 @@ example multiple quest lines:
   }
 ]
 ````
+
+
+[Next: Adding a Quest](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Adding-a-Quest)
