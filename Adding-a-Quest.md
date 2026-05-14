@@ -157,6 +157,24 @@ A quest has a "start" and a "complete" section.
 ## Task
 (Mandatory)
 
+There are many task already added by the Quest Giver Mod:
+* `"craft"`
+* `"gift"`
+* `"item_stack"`
+* `"kill"`
+* `"pet"`
+* `"tame"`
+* `"biome"`
+* `structure"`
+* `"special_task"`
+
+The `"id"` is followed up by the indication of what quest.
+````
+"id": "quest_giver:gift"
+````
+
+### Gift
+
 ````
 "tasks": [
     {
