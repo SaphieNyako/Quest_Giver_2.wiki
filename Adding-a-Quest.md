@@ -173,7 +173,24 @@ The `"id"` is followed up by the indication of what quest.
 "id": "quest_giver:gift"
 ````
 
+### Craft
+
+If the player crafts the requested item with a **vanilla minecraft Crafting Table** the quest will be completed
+Other ways of creating an item could be added by Modders by making a custum made Task.
+
+````
+"tasks": [
+    {
+      "id": "quest_giver:craft",
+      "item": {
+        "item": "minecraft:smoker"
+      }
+    }
+  ]
+````
 ### Gift
+
+If the player right clicks the NPC with the requested item the quest will be completed.
 
 ````
 "tasks": [
@@ -182,6 +199,19 @@ The `"id"` is followed up by the indication of what quest.
       "item": {
         "item": "minecraft:iron_sword"
       }
+    }
+  ]
+````
+
+### Tame
+
+This task will be completed if the entity referrenced at `"type"` is tamed.
+
+````
+"tasks": [
+    {
+      "type": "minecraft:wolf",
+      "id": "quest_giver:tame"
     }
   ]
 ````
