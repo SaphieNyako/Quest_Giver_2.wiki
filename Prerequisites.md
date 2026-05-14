@@ -1,6 +1,6 @@
 This pages shows what knowledge you should have before starting to use Quest Giver.
 
-### Data/Resource Packs
+## Data/Resource Packs
 
 You will need a basic understanding of data/resource packs.
 The vanilla minecraft pages concerning these topics should provide sufficient information.
@@ -14,13 +14,13 @@ and under stand how minecraft uses namespace ID's as resource locations.
 
 [Resource Locations](https://minecraft.wiki/w/Resource_location)
 
-### JSON files
+## JSON files
 You should know the basic of using, creating and changing JSON files.
 Understanding the data types and syntax helps you recognise and avoid mistakes.
 
 [JSON files](https://en.wikipedia.org/wiki/JSON#Syntax)
 
-### Editing Program
+## Editing Program
 
 For editing these files I recommend you use Visual Studio Code or other programs that support JSON editing. 
 Event thou it works, I don't recommend using Notepad or any other text editing program.
