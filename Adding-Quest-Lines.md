@@ -73,7 +73,6 @@ example multiple quest lines:
     "quest_line_id": "example_quest_line",
     "entity_id": "minecraft:villager",
     "name": "Bob"
-    "background_name": "
   },
   {
     "quest_line_id": "additional_quest_line",
@@ -83,8 +82,10 @@ example multiple quest lines:
 ````
 
 ## Custom Background
+(Optional)
 
 You can add your own custom background.
+If you leave `"background_name"` out Quest Giver will use the default images.
 
 ````
 {
@@ -96,6 +97,9 @@ You can add your own custom background.
 ````
 The string after `"background_name":` has to match the prefix of the `my_own`_background_01.png
 The image should match with the png provided.
+
+Since this was based of my own images you have to make something simular. 
+Overlapping the image in a editing program should work. 
 
 [Images](https://github.com/SaphieNyako/Quest_Giver_2/tree/project/neoforge/1.21/src/main/resources/assets/quest_giver/textures/gui)
 
