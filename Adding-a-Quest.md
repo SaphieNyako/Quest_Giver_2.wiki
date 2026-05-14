@@ -107,7 +107,7 @@ The parent of `quest_02.json` would be: "parent": ````"parent": "quest_giver:que
 
 ## Start
 
-A quest "start" and "complete" story.
+A quest has a "start" and a "complete" section.
 
 
 ````
