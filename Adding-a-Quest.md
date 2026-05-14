@@ -1,6 +1,6 @@
 [Previous: Adding Quest Lines](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Adding-Quest-Lines)
 
-Root Quest Line
+### Root Quest Line
 
 A Quest Line has Multiple Quests. 
 A Quest Line should always start with a `root.json`
@@ -23,6 +23,8 @@ A Quest Line should always start with a `root.json`
 
 This will have an accept and decline button. Once a player clicks accept they can continue the questline.
 Accepting saves the quest line on the player data.
+
+### Quest Setup
 
 After the `root.json` come all the other quests of the questline.
 These quest can have any name unlike the `root.json` file. 
