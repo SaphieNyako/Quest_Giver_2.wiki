@@ -168,7 +168,7 @@ There are many task already added by the Quest Giver Mod:
 * `structure"`
 * `"special_task"`
 
-The `"id"` is followed up by the indication of what quest.
+The `"id"` is followed up by the indication of what task option.
 ````
 "id": "quest_giver:gift"
 ````
@@ -287,3 +287,48 @@ Modders can add special Tasks.
 (link)
 
 ## Reward
+
+There are two reward options already added by the Quest Giver Mod:
+* `"item"`
+* `"command"`
+
+The `"id"` is followed up by the indication of what reward option.
+````
+"id": "quest_giver:item"
+````
+
+### Item
+
+After completing the quest the player will get an item. 
+**Note:** This doesnt have a nbt option (yet).
+
+````
+"rewards": [
+    {
+      "id": "quest_giver:item",
+      "item": {
+        "count": 1,
+        "item": "minecraft:experience_bottle"
+      }
+    }
+  ]
+````
+
+### Command
+
+When the quest is done a command will run.
+[Commands Wiki](https://minecraft.wiki/w/Commands)
+
+**Note:** The command will run from the player. 
+Find the player that completed the quest with @s
+
+"rewards": [
+    {
+      "id": "quest_giver:command",
+      "command": "Insert Command String"
+    }
+  ]
+
+### Custom Rewards
+
+Modders can make Custom Reward Options
