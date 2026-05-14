@@ -58,8 +58,9 @@ In the `quest_line_links.json` file you can do this as in the following example
   }
 ]
 ````
-**Note:** When right clicking a villager named Bob it will now open a quest window.
-The `"name"` is not manditory, but that would mean all villagers will have the same quest line.
+ When right clicking a villager named Bob it will now open a quest window.
+
+**Note:**The `"name"` is not manditory, but that would mean all villagers will have the same quest line.
 
 example multiple quest lines:
 
