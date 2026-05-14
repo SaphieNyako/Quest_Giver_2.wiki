@@ -1,6 +1,6 @@
 [Previous: Getting Started](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Getting-Started)
 
-### Quest Line Name
+## Quest Line Name
 
 **Note:** A quest line holds multiple quests. 
 So you can have multiple quest lines with multiple quests. 
@@ -45,7 +45,7 @@ You can add additional quest lines.
 
 ````
 
-### Linking the Quest Line
+## Linking the Quest Line
 
 Now you want to link this quest line to a Entity/NPC
 In the `quest_line_links.json` file you can do this as in the example below.
