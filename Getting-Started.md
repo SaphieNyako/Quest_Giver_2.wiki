@@ -6,7 +6,7 @@ Either by using Maven or droping the mod in the workspace folder.
 [Maven](https://www.cursemaven.com)
 
 ### Example Structure
-`
+````
 ├── assets
 │   └── quest_giver
 │       └── textures
