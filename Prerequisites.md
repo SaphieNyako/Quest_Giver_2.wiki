@@ -5,7 +5,7 @@ This pages shows what knowledge you should have before starting to use Quest Giv
 You will need a basic understanding of data/resource packs.
 The vanilla minecraft pages concerning these topics should provide sufficient information.
  
-[Resourse Packs](https://minecraft.wiki/w/Resource_pack#Folder_structure)
+[Resource Packs](https://minecraft.wiki/w/Resource_pack#Folder_structure)
 
 [Data Packs](https://minecraft.wiki/w/Data_Pack#Folder_structure)
 
