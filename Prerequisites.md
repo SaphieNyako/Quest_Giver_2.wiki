@@ -14,3 +14,8 @@ and under stand how minecraft uses namespace ID's as resource locations.
 
 [Resource Locations](https://minecraft.wiki/w/Resource_location)
 
+JSON files
+You should know the basic of using, creating and changing JSON files.
+Understanding the data types and syntax helps you recognise and avoid mistakes.
+
+[JSON files](https://en.wikipedia.org/wiki/JSON#Syntax)
