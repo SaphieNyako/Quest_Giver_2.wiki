@@ -126,7 +126,7 @@ A quest has a "start" and a "complete" section.
 
 <img width="500" height="280" alt="2026-05-14_17 52 00" src="https://github.com/user-attachments/assets/8173bd0c-253e-421e-a56b-8dc363462a02" />
 
-`"descirption"` shows the quest text with `"translate"`. This could describe what you want the player to do.
+`"descriptionn"` shows the quest text with `"translate"`. This could describe what you want the player to do.
 
 `"title"` the title will be shown above the quest window. This also has `"translate"` to show the text.
 
@@ -148,7 +148,7 @@ A quest has a "start" and a "complete" section.
 
 <img width="500" height="280" alt="2026-05-14_17 52 14" src="https://github.com/user-attachments/assets/eaa69d61-5de1-4391-b0b2-06e34b6abdae" />
 
-`"descirption"` shows the quest text with `"translate"`. This could describe what happens after the player completed their task.
+`"description"` shows the quest text with `"translate"`. This could describe what happens after the player completed their task.
 
 `"title"` the title will be shown above the quest window. This also has `"translate"` to show the text.
 
