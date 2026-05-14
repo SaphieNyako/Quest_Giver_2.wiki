@@ -32,8 +32,7 @@ Either by using Maven or droping the mod in the workspace folder.
 ````
 ### Quest Line Name
 
-Decide on a name for your questline.
-And add it to the `quest_line_links.json` file.
+Decide on a name for your questline and add it to the `quest_line_links.json` file.
 ````
 {
   "names": [
