@@ -1,3 +1,5 @@
+[Previous: Getting Started](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Getting-Started)
+
 ### Quest Line Name
 
 **Note:** A quest line holds multiple quests. 
