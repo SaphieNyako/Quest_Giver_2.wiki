@@ -34,9 +34,11 @@ Quest Line Name
 
 Decide on a name for your questline.
 And add it to the `quest_line_links.json` file.
+````
+{
+  "names": [
+    "example_quest"
+  ]
+}
+````
 
-`{`
-  `"names": [`
-    `"example_quest"`
-  `]`
-`}`
