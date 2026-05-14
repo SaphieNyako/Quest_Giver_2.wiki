@@ -88,4 +88,6 @@ quest_lines
                 ├── quest_03.json
 ````
 
-The parent of quest_01.json would be: "parent": ````"parent": "quest_giver:root" ````
+The parent of `quest_01.json` would be: "parent": ````"parent": "quest_giver:root" ````
+
+The parent of `quest_02.json` would be: "parent": ````"parent": "quest_giver:quest_02" ````
