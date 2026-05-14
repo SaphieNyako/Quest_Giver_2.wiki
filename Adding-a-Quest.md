@@ -146,7 +146,7 @@ A quest has a "start" and a "complete" section.
 ````
 `"complete"` also has a "descirption" and a "title".
 
-<img width="500" height="480" alt="2026-05-14_17 52 14" src="https://github.com/user-attachments/assets/eaa69d61-5de1-4391-b0b2-06e34b6abdae" />
+<img width="500" height="280" alt="2026-05-14_17 52 14" src="https://github.com/user-attachments/assets/eaa69d61-5de1-4391-b0b2-06e34b6abdae" />
 
 `"descirption"` shows the quest text with `"translate"`. This could describe what happens after the player completed their task.
 
