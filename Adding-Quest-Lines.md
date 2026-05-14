@@ -48,7 +48,6 @@ You can add additional quest lines.
 ### Linking the Quest Line
 
 Now you want to link this quest line to a Entity/NPC
-
 In the `quest_line_links.json` file you can do this as in the example below.
 
 **Note:** For Modders there is an additional way to do this via the QuestGiverAPI.
@@ -64,7 +63,7 @@ In the `quest_line_links.json` file you can do this as in the example below.
 ````
  When right clicking a villager named Bob it will now open a quest window.
 
-**Note:**The `"name"` is not manditory, but that would mean all villagers will have the same quest line.
+**Note:** The `"name"` is not manditory, but that would mean all villagers will have the same quest line.
 
 example multiple quest lines:
 
