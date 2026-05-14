@@ -6,7 +6,7 @@ Either by using Maven or droping the mod in the workspace folder.
 [Maven](https://www.cursemaven.com)
 
 ### Example Structure
-``
+````
 ├── assets
 │   └── quest_giver
 │       └── textures
@@ -30,4 +30,4 @@ Either by using Maven or droping the mod in the workspace folder.
         ├── quest_line_names.json
         └── special_task_actions.json'
 
-
+Test
