@@ -30,3 +30,5 @@ Either by using Maven or droping the mod in the workspace folder.
         ├── quest_line_names.json
         └── special_task_actions.json
 ````
+
+[Next: Adding Quest Lines](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Adding-Quest-Lines)
