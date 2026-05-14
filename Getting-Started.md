@@ -30,4 +30,13 @@ Either by using Maven or droping the mod in the workspace folder.
         ├── quest_line_names.json
         └── special_task_actions.json
 ````
-Test
+Quest Line Name
+
+Decide on a name for your questline.
+And add it to the `quest_line_links.json` file.
+
+`{`
+  `"names": [`
+    `"example_quest"`
+  `]`
+`}`
