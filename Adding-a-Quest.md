@@ -121,4 +121,13 @@ A quest "start" and "complete" story.
   }
 
 ````
-"start" has a With a "descirption" and a "title".
+`"start"` has a With a "descirption" and a "title".
+
+<img width="500" height="280" alt="2026-05-14_17 52 00" src="https://github.com/user-attachments/assets/8173bd0c-253e-421e-a56b-8dc363462a02" />
+
+`"descirption"` show the quest text with `"translate"`. This could describe what you want the player to do.
+
+**Note:** This could also show a link to the lang file. 
+
+
+
