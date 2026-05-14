@@ -73,6 +73,7 @@ example multiple quest lines:
     "quest_line_id": "example_quest_line",
     "entity_id": "minecraft:villager",
     "name": "Bob"
+    "background_name": "
   },
   {
     "quest_line_id": "additional_quest_line",
@@ -80,6 +81,39 @@ example multiple quest lines:
   }
 ]
 ````
+
+## Custom Background
+
+You can add your own custom background.
+
+````
+{
+    "quest_line_id": "example_quest_line",
+    "entity_id": "minecraft:villager",
+    "name": "Bob"
+    "background_name": "my_own"
+  }
+````
+The string after `"background_name":` has to match the prefix of the `my_own`_background_01.png
+The image should match with the png provided.
+
+[Images](https://github.com/SaphieNyako/Quest_Giver_2/tree/project/neoforge/1.21/src/main/resources/assets/quest_giver/textures/gui)
+
+````
+├── assets
+   └── quest_giver
+       └── textures
+           └── gui
+               ├── my_own_background_01.png
+               ├── my_own_background_02.png
+               ├── my_own_background_03.png
+               ├── my_own_button.png
+               └── my_own_button_small.png
+                   
+````
+
+<img width="500" height="280" alt="2026-05-13_10 39 18" src="https://github.com/user-attachments/assets/467b638d-09d9-4f73-82c6-5b5b06306cc6" />
+
 
 
 [Next: Adding a Quest](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Adding-a-Quest)
