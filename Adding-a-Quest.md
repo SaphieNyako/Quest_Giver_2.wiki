@@ -30,6 +30,7 @@ These quest can have any name unlike the `root.json` file.
 ````
 {
   "parent": "quest_giver:root",
+  "icon": "minecraft:iron_sword",
   "complete": {
     "description": {
       "translate": "Thank you for giving the sword!"
@@ -38,7 +39,6 @@ These quest can have any name unlike the `root.json` file.
       "translate": "Gift Example"
     }
   },
-  "icon": "minecraft:iron_sword",
   "start": {
     "description": {
       "translate": "Give a sword to the Quest Giver."
@@ -57,5 +57,6 @@ These quest can have any name unlike the `root.json` file.
   ]
 }
 ````
+
 
 
