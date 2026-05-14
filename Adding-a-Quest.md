@@ -34,14 +34,6 @@ These quest can have any name unlike the `root.json` file.
 {
   "parent": "quest_giver:root",
   "icon": "minecraft:iron_sword",
-  "complete": {
-    "description": {
-      "translate": "Thank you for giving the sword!"
-    },
-    "title": {
-      "translate": "Gift Example"
-    }
-  },
   "start": {
     "description": {
       "translate": "Give a sword to the Quest Giver."
@@ -55,6 +47,23 @@ These quest can have any name unlike the `root.json` file.
       "id": "quest_giver:gift",
       "item": {
         "item": "minecraft:iron_sword"
+      }
+    }
+  ],
+  "complete": {
+    "description": {
+      "translate": "Thank you for giving the sword!"
+    },
+    "title": {
+      "translate": "Gift Example"
+    }
+  },
+  "rewards": [
+    {
+      "id": "quest_giver:item",
+      "item": {
+        "count": 1,
+        "item": "minecraft:experience_bottle"
       }
     }
   ]
