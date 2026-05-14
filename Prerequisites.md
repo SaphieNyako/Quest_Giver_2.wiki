@@ -26,3 +26,5 @@ For editing these files I recommend you use Visual Studio Code or other programs
 Event thou it works, I don't recommend using Notepad or any other text editing program.
 
 [Visual Studio Code](https://code.visualstudio.com/download)
+
+[Next: Getting Started](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Getting-Started)
