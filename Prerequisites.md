@@ -9,4 +9,8 @@ The vanilla minecraft pages concerning these topics should provide sufficient in
 
 [Data Packs](https://minecraft.wiki/w/Data_Pack#Folder_structure)
 
-You should be able to recognise the structure of how data/resource packs are build up. 
+You should be able to recognise the structure of how data/resource packs are build up
+and under stand how minecraft uses namespace ID's as resource locations. 
+
+[Resource Locations](https://minecraft.wiki/w/Resource_location)
+
