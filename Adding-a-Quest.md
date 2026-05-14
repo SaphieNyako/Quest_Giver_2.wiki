@@ -24,6 +24,8 @@ A Quest Line should always start with a `root.json`
 This will have an accept and decline button. Once a player clicks accept they can continue the questline.
 Accepting saves the quest line on the player data.
 
+<img width="500" height="280" alt="2026-05-14_17 51 50" src="https://github.com/user-attachments/assets/46e70854-792c-4a6a-8305-c6c2605f7e3f" />
+
 
 ## Quest Setup
 
@@ -103,5 +105,20 @@ The parent of `quest_02.json` would be: "parent": ````"parent": "quest_giver:que
 
 `"icon": "minecraft:iron_sword"` will display a iron sword.
 
+## Start
+
+A quest "start" and "complete" story.
 
 
+````
+"start": {
+    "description": {
+      "translate": "Give a sword to the Quest Giver."
+    },
+    "title": {
+      "translate": "Gift Example"
+    }
+  }
+
+````
+"start" has a With a "descirption" and a "title".
