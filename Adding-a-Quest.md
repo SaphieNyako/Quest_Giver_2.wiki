@@ -1,0 +1,61 @@
+[Previous: Adding Quest Lines](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Adding-Quest-Lines)
+
+Root Quest Line
+
+A Quest Line has Multiple Quests. 
+A Quest Line should always start with a `root.json`
+
+**Example:**
+````
+{
+  "icon": "minecraft:book",
+  "start": {
+    "description": {
+      "translate": "This is the start of the quest. Giving option to accept or decline the Quest Line."
+    },
+    "title": {
+      "translate": "Root QuestLine Starts"
+    }
+  }
+}
+````
+**Note:** The root file only has a `"start"` and no `"complete"`
+This will have an accept and decline button. Once a player clicks accept they can continue the questline.
+Accepting saves the quest line on the player data.
+
+After the `root.json` come all the other quests of the questline.
+These quest can have any name unlike the `root.json` file. 
+
+**example quest json setup:**
+````
+{
+  "parent": "quest_giver:root",
+  "complete": {
+    "description": {
+      "translate": "Thank you for giving the sword!"
+    },
+    "title": {
+      "translate": "Gift Example"
+    }
+  },
+  "icon": "minecraft:iron_sword",
+  "start": {
+    "description": {
+      "translate": "Give a sword to the Quest Giver."
+    },
+    "title": {
+      "translate": "Gift Example"
+    }
+  },
+  "tasks": [
+    {
+      "id": "quest_giver:gift",
+      "item": {
+        "item": "minecraft:iron_sword"
+      }
+    }
+  ]
+}
+````
+
+
