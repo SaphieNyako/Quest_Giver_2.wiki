@@ -20,8 +20,11 @@ These basic format options start with a `$()` and a $() indicating where it ends
 ````
 
 `$(b)` **Bold**
+
 `$(i)` _italic_
+
 `$(u)` underline
+
 `$(s)` strikethrough
 
 ### Color
