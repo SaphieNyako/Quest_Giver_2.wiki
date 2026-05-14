@@ -24,6 +24,7 @@ A Quest Line should always start with a `root.json`
 This will have an accept and decline button. Once a player clicks accept they can continue the questline.
 Accepting saves the quest line on the player data.
 
+
 ### Quest Setup
 
 After the `root.json` come all the other quests of the questline.
