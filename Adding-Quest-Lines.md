@@ -6,7 +6,7 @@
 So you can have multiple quest lines with multiple quests. 
 But the quests in a quest line follow each other up.
 
-Decide on a name for your questline and add it to the `quest_line_links.json` file.
+Decide on a name for your questline and add it to the `quest_line_names.json` file.
 In this example we use `example_quest_line` but it can be what ever you want.
 
 ````
