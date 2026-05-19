@@ -9,16 +9,7 @@ Either by using Maven or droping the mod in the workspace folder.
 
 ### Example Structure
 ````
-├── assets
-│   └── quest_giver
-│       └── textures
-│           └── gui
-│               ├── your_background_name_background_01.png
-│               ├── your_background_name_background_02.png
-│               ├── your_background_name_background_03.png
-│               ├── your_background_name_button.png
-│               └── your_background_name_button_small.png
-│                   
+                  
 └── data
     └── quest_giver
         ├── quest_lines
