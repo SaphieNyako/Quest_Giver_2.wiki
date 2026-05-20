@@ -1,6 +1,6 @@
 Welcome to the Quest Giver (2) wiki!
 
-The Quest Giver mods gives Modders and Modpack makers the option
+The Quest Giver mod gives Modders and Modpack makers the option
 to create their very own Quest system. 
 
 It's based on my quest system of Feywild.
