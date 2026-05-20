@@ -24,4 +24,4 @@ Either by using Maven or droping the mod in the workspace folder.
         └── special_task_actions.json
 ````
 
-[Next: Adding Quest Lines](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Adding-Quest-Lines)
+[Next: Adding Quest Lines](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Step-4-%E2%80%90-Adding-Quest-Lines)
