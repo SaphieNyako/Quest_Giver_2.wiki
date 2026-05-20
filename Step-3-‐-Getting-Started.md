@@ -1,4 +1,4 @@
-[Previous: Prerequisites](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Prerequisites)
+[Previous: Prerequisites](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Step-2-%E2%80%90-Prerequisites)
 
 ## Install Quest Giver
 
