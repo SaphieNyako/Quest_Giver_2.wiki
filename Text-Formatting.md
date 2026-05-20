@@ -10,7 +10,11 @@
 ````
 `"translate"` can contain a String with format indicator. 
 
+### New Line
+
 `\n` starts a new line.
+
+### Basic Format
 
 These basic format options start with a `$()` and a $() indicating where it ends. 
 
