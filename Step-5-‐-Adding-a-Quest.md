@@ -152,7 +152,7 @@ A quest has a "start" and a "complete" section.
 
 `"title"` the title will be shown above the quest window. This also has `"translate"` to show the text.
 
-`"translate"` is a String. It can also have a link to a lang file. This can also be formatted(link).
+`"translate"` is a String. It can also have a link to a lang file. This can also be [formatted](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Text-Formatting).
 
 ## Task
 (Mandatory)
