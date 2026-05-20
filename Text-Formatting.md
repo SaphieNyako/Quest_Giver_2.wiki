@@ -10,11 +10,11 @@
 ````
 `"translate"` can contain a String with format indicator. 
 
-### New Line
+## New Line
 
 `\n` starts a new line.
 
-### Basic Format
+## Basic Format
 
 These basic format options start with a `$()` and a $() indicating where it ends. 
 
@@ -31,7 +31,7 @@ These basic format options start with a `$()` and a $() indicating where it ends
 
 `$(s)` strikethrough
 
-### Color
+## Color
 
 The coloring format option start with a `$(#hexcode)` and a $() indicating where it ends. 
 
