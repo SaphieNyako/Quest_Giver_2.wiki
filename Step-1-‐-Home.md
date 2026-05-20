@@ -22,4 +22,4 @@ If the Task requirements are met a Complete Window will pop up when interacting 
 
 <img width="500" height="280" alt="2026-05-14_17 52 14" src="https://github.com/user-attachments/assets/eaa69d61-5de1-4391-b0b2-06e34b6abdae" />
 
-[Next: Prerequisites](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Prerequisites)
+[Next: Prerequisites](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Step-2-%E2%80%90-Prerequisites)
