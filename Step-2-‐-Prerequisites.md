@@ -27,4 +27,4 @@ Event thou it works, I don't recommend using Notepad or any other text editing p
 
 [Visual Studio Code](https://code.visualstudio.com/download)
 
-[Next: Getting Started](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Getting-Started)
+[Next: Getting Started](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Step-3-%E2%80%90-Getting-Started)
