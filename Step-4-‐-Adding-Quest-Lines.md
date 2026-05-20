@@ -1,4 +1,4 @@
-[Previous: Getting Started](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Getting-Started)
+[Previous: Getting Started](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Step-3-%E2%80%90-Getting-Started)
 
 ## Quest Line Name
 
