@@ -120,4 +120,4 @@ Overlapping the image in a editing program should work.
 
 
 
-[Next: Adding a Quest](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Adding-a-Quest)
+[Next: Adding a Quest](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Step-5-%E2%80%90-Adding-a-Quest)
