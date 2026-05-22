@@ -329,6 +329,15 @@ Find the player that completed the quest with @s
     }
   ]
 ````
+````
+"rewards": [
+    {
+      "id": "quest_giver:command",
+      "command": "effect give @s minecraft:speed 30 1"
+    }
+  ]
+````
+
 ### Custom Rewards
 
 Modders can make Custom Reward Options
