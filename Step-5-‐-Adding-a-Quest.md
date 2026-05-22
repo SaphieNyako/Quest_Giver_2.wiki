@@ -337,6 +337,20 @@ Find the player that completed the quest with @s
     }
   ]
 ````
+### FTB Command Reward
+
+[FTB Commands](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fdocs.feed-the-beast.com%252fmod-docs%252fmods%252fsuite%252fQuests%252fDeveloper%252fCommands%252f)
+
+ 
+
+````
+"rewards": [
+    {
+      "id": "quest_giver:command",
+      "command": "ftbquests change_progress @s complete-all"
+    }
+  ]
+````
 
 ### Custom Rewards
 
