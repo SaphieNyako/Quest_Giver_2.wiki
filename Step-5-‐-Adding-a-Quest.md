@@ -191,10 +191,12 @@ Other ways of creating an item could be added by Modders by making a custum made
 ### Gift
 
 If the player right clicks the NPC with the requested item the quest will be completed.
+Additionally you can add "times" for how many times this task should be done to be completed.
 
 ````
 "tasks": [
     {
+      "times": 1
       "id": "quest_giver:gift",
       "item": {
         "item": "minecraft:iron_sword"
@@ -204,7 +206,7 @@ If the player right clicks the NPC with the requested item the quest will be com
 ````
 ### Item Stack
 
-If the player has the required amount of items in their inventory the quest will be completed. 
+If the player has the required amount of items as a stack in their inventory the quest will be completed. 
 
 ````
 "tasks": [
