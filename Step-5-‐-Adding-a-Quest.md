@@ -27,6 +27,29 @@ Accepting saves the quest line on the player data.
 <img width="500" height="280" alt="2026-05-14_17 51 50" src="https://github.com/user-attachments/assets/46e70854-792c-4a6a-8305-c6c2605f7e3f" />
 
 
+## End Quest
+(Optional) **added in 1.5.0+**
+
+As every questline has a Root a questline can also have an `end.json`
+If the questline doesn't have an end file it will show nothing after the last quest has been completed.
+So this is optional.
+
+**Example:**
+````
+{
+  "icon": "minecraft:bone",
+  "start": {
+    "description": {
+      "translate": "This is the end of the Wolfie quest. Thank you for helping Wolfie out."
+    },
+    "title": {
+      "translate": "Wolfie QuestLine Ends"
+    }
+  }
+}
+````
+
+
 ## Quest Setup
 
 After the `root.json` come all the other quests of the questline.
