@@ -119,5 +119,28 @@ Overlapping the image in a editing program should work.
 <img width="500" height="280" alt="2026-05-13_10 39 18" src="https://github.com/user-attachments/assets/467b638d-09d9-4f73-82c6-5b5b06306cc6" />
 
 
+## Interaction Item
+(Optional) **added in 1.5.0+**
+You can add an interaction item to the Quest Link file using `"interaction_item"`.
+This way you can avoid overwriting interaction, like for example villager trading.
+
+**Example:**
+````
+[
+  {
+    "quest_line_id": "wolf_quest",
+    "entity_id": "minecraft:wolf",
+    "name": "Wolfie",
+    "scale": 1.0,
+    "interaction_item": "quest_giver:quest_scroll"
+  },
+  {
+    "quest_line_id": "villager_quest",
+    "entity_id": "minecraft:villager",
+    "name": "Bob",
+    "interaction_item": "quest_giver:quest_scroll"
+  }
+]
+````
 
 [Next: Adding a Quest](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Step-5-%E2%80%90-Adding-a-Quest)
