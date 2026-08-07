@@ -177,6 +177,8 @@ The `"id"` is followed up by the indication of what task option.
 
 If the player crafts the requested item with a **vanilla minecraft Crafting Table** the quest will be completed
 Other ways of creating an item could be added by Modders by making a custum made Task.
+Additionally you can add `"times"` for how many times this task should be done to be completed.
+
 
 ````
 "tasks": [
@@ -191,12 +193,12 @@ Other ways of creating an item could be added by Modders by making a custum made
 ### Gift
 
 If the player right clicks the NPC with the requested item the quest will be completed.
-Additionally you can add "times" for how many times this task should be done to be completed.
+Additionally you can add `"times"` for how many times this task should be done to be completed.
 
 ````
 "tasks": [
     {
-      "times": 1
+      "times": 2
       "id": "quest_giver:gift",
       "item": {
         "item": "minecraft:iron_sword"
@@ -236,6 +238,8 @@ If the player killed the `"entity"` that is referrenced a certain amount of `"ti
 ### Pet
 
 If the player right clicks the entity referrenced at `"type"` without holding an item the quest will be completed.
+Additionally you can add `"times"` for how many times this task should be done to be completed.
+
 
 ````
 "tasks": [
@@ -248,6 +252,8 @@ If the player right clicks the entity referrenced at `"type"` without holding an
 ### Tame
 
 This task will be completed if the entity referrenced at `"type"` is tamed.
+Additionally you can add `"times"` for how many times this task should be done to be completed.
+
 
 ````
 "tasks": [
