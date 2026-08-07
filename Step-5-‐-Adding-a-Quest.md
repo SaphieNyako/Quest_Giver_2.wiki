@@ -84,12 +84,15 @@ If the parent quest is done this quest will be it's follow up.
 
 **Note:** There can be multiple quests with the same parent. 
 ````
-quest_lines
-         └── your_quest_line_name
-                ├── root.json
-                ├── quest_01.json
-                ├── quest_02.json
-                ├── quest_03.json
+
+── data
+    └── quest_giver
+        └── quest_lines
+              └── your_quest_line_name
+                     ├── root.json
+                     ├── quest_01.json
+                     ├── quest_02.json
+                     ├── quest_03.json
 ````
 
 The parent of `quest_01.json` would be: "parent": ````"parent": "quest_giver:root" ````
