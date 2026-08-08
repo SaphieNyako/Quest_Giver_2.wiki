@@ -314,6 +314,21 @@ If the player moves into the space of the `"structure"` the quest will be comple
     }
   ]
 ````
+### Complete Quest
+
+If a player completes a certain `"quest"` in another `"questline"` this Task will be completed.
+
+
+````
+"tasks": [
+    {
+      "id": "quest_giver:complete_quest",
+      "quest_line": "wolf_quest",
+      "quest": "quest_wolfie_03"
+    }
+  ]
+````
+
 
 ### Special Task
 
