@@ -315,6 +315,7 @@ If the player moves into the space of the `"structure"` the quest will be comple
   ]
 ````
 ### Complete Quest
+**added in 1.5.0+**
 
 If a player completes a certain `"quest"` in another `"questline"` this Task will be completed.
 
