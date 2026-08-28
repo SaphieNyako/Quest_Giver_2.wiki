@@ -221,6 +221,8 @@ Additionally you can add `"times"` for how many times this task should be done t
 If the player right clicks the NPC with the requested item the quest will be completed.
 Additionally you can add `"times"` for how many times this task should be done to be completed.
 
+(5.6.0) Set a specific `"entity"` for you gift task using
+
 ````
 "tasks": [
     {
@@ -229,6 +231,7 @@ Additionally you can add `"times"` for how many times this task should be done t
       "item": {
         "item": "minecraft:iron_sword"
       }
+      "entity": "your_mod:your_mob"
     }
   ]
 ````
