@@ -202,7 +202,7 @@ The `"id"` is followed up by the indication of what task option.
 
 ## Reward
 (Optional)
-There are two reward options already added by the Quest Giver Mod:
+There are reward options already added by the Quest Giver Mod:
 * `"item"`
 * `"command"`
 
