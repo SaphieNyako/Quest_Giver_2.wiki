@@ -34,7 +34,7 @@ As every questline has a Root a questline can also have an `end.json`
 If the questline doesn't have an end file it will show nothing after the last quest has been completed.
 So this is optional.
 
-The end.json doesnt require a complete section or a task and reward.
+The end.json doesnt have a complete section or a task and reward.
 
 **Example:**
 ````
