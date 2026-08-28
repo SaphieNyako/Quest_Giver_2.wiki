@@ -199,6 +199,7 @@ The `"id"` is followed up by the indication of what task option.
 "id": "quest_giver:gift"
 ````
 
+[How to add Tasks](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Tasks)
 
 ## Reward
 (Optional)
