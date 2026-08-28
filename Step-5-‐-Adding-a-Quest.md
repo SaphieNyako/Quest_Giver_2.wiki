@@ -211,3 +211,4 @@ The `"id"` is followed up by the indication of what reward option.
 ````
 "id": "quest_giver:item"
 ````
+[How to add Rewards](https://github.com/SaphieNyako/Quest_Giver_2/wiki/Rewards)
