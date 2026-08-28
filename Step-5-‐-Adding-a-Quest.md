@@ -74,6 +74,7 @@ These quest can have any name unlike the `root.json` file.
       "item": {
         "item": "minecraft:iron_sword"
       }
+      "entity": "your_mod:your_creature"
     }
   ],
   "complete": {
